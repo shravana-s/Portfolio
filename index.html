@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shravana Sharma · Product designer</title>
-<meta name="description" content="Product designer. I make apps for health, travel and security feel clear, calm and a little bit delightful.">
+<meta name="description" content="Product designer. I make apps and dashboards feel clear, calm and a little bit delightful.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
@@ -42,6 +42,8 @@ header.top .wrap{display:flex;align-items:center;gap:6px;min-height:68px}
 #theme svg{width:20px;height:20px}#theme .sun{display:none}
 :root[data-theme=dark] #theme .sun{display:block}:root[data-theme=dark] #theme .moon{display:none}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) #theme .sun{display:block}:root:not([data-theme=light]) #theme .moon{display:none}}
+
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 /* hero */
 .hero{padding-block:clamp(16px,3vw,40px) 0;text-align:center;position:relative}
@@ -92,15 +94,18 @@ header.top .wrap{display:flex;align-items:center;gap:6px;min-height:68px}
 .proj:hover .go i{transform:rotate(-45deg);background:var(--sel);color:#17181B}
 .proj .fig{grid-column:1/-1;position:relative;z-index:1;justify-self:start;font:500 14px var(--mono);color:var(--soft);text-underline-offset:4px;min-height:44px;display:inline-flex;align-items:center;gap:6px}
 .proj .fig:hover,.proj .fig:focus-visible{background:var(--sel);color:#17181B}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .note{font:400 13.5px var(--mono);color:var(--soft);margin-top:22px}
+
+.proj .wb{width:100%;max-width:560px;border:2px solid #17181B;border-bottom:0;border-radius:12px 12px 0 0;background:#17181B;overflow:hidden}
+.wb span{display:flex;gap:6px;padding:8px 12px}.wb u{width:8px;height:8px;border-radius:50%;background:#55565C}.wb img{display:block;width:100%;height:auto}
+.proj .stage:has(.wb){padding-inline:6%}
 
 /* about */
 .about .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(32px,6vw,96px)}
 .about h2{font-size:clamp(28px,3.6vw,46px)}
 .about h2 mark{background:var(--sel);color:#17181B;padding:0 .12em;border-radius:6px}
 .xp{list-style:none;margin:28px 0 0;padding:0;border-top:2px solid var(--ink)}
-.xp li{display:grid;grid-template-columns:100px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.xp li{display:grid;grid-template-columns:124px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
 .xp span{font:500 14px var(--mono)}.xp b{display:block;font-weight:600}.xp small{color:var(--soft);font-size:15px}
 .tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
 .tools span{font:500 13.5px var(--mono);border:1.5px solid var(--ink);border-radius:99px;padding:5px 12px}
@@ -150,13 +155,13 @@ footer a{color:var(--tapeink);text-decoration:none;padding:10px 0}
 <section class="hero"><div class="hz" id="hz"><div class="trail" id="trail" aria-hidden="true"></div><div class="wrap">
   <span class="lbl">( Hello, I'm )</span>
   <h1>Shravana Sharma</h1>
-  <p class="sub">Product designer. I make apps for health, travel and security feel clear, calm and a little bit delightful.</p>
+  <p class="sub">Product designer. I make apps and dashboards feel clear, calm and a little bit delightful.</p>
   <span class="avail"><b></b>Open to product design roles</span>
 </div></div>
 </section>
 
 <section id="work"><div class="wrap">
-  <div class="head"><div><span class="lbl">( Selected work )</span><h2>Three apps, three identities, one way of working.</h2></div><p class="soft">Each project keeps its own look. The case studies show the decisions behind them.</p></div>
+  <div class="head"><div><span class="lbl">( Selected work )</span><h2>Five projects, five identities, one way of working.</h2></div><p class="soft">Each project keeps its own look. The case studies show the decisions behind them.</p></div>
   <div class="work" id="projects"></div>
 </div></section>
 
@@ -167,11 +172,11 @@ footer a{color:var(--tapeink);text-decoration:none;padding:10px 0}
   </div>
   <div>
     <p>I studied electronics engineering and moved into design because I cared more about the person holding the device than the circuit inside it.</p>
-    <p class="soft">I've designed learner-facing screens and run the design system at a language-learning app, and designed analytics dashboards for a retail SaaS startup.</p>
+    <p class="soft">At Unacademy's Airlearn I designed screens for learners and looked after the design system. Before that, I designed retail dashboards at NuvoRetail.</p>
     <ul class="xp">
-      <li><span>2026</span><div><b>Product operations and designer</b><small>Language-learning app</small></div></li>
-      <li><span>2025</span><div><b>UI/UX design intern</b><small>Retail analytics SaaS</small></div></li>
-      <li><span>2022–26</span><div><b>B.Tech, Electronics and Telecommunication</b><small>Engineering degree</small></div></li>
+      <li><span>Feb–Aug 2026</span><div><b>Unacademy, Airlearn</b><small>Product operations and designer. Learner screens and the design system for a language app.</small></div></li>
+      <li><span>May–Aug 2025</span><div><b>NuvoRetail, Enlytical.ai</b><small>UI/UX design intern. Responsive dashboards for retail analytics.</small></div></li>
+      <li><span>2022–26</span><div><b>B.Tech, Electronics and Telecommunication</b><small>Kalinga Institute of Industrial Technology</small></div></li>
     </ul>
     <div class="tools"><span>Figma</span><span>Prototyping</span><span>Design systems</span><span>User research</span><span>Adobe XD</span></div>
   </div>
@@ -194,10 +199,10 @@ footer a{color:var(--tapeink);text-decoration:none;padding:10px 0}
     <h2>Say hello.</h2>
     <div class="mail"><a href="mailto:sharmashravana8@gmail.com">sharmashravana8@gmail.com</a><button id="copy" type="button">Copy email</button></div>
   </div>
-  <div class="card"><b>Currently</b>Looking for a product design role where I can own flows end to end.<ul><li>Mobile and web apps</li><li>Design systems</li><li>India or remote</li></ul></div>
+  <div class="card"><b>Currently</b>Looking for a product design role where I can own flows end to end.<ul><li>Mobile and web apps</li><li>Design systems</li><li>Bengaluru, on-site or remote</li></ul></div>
 </div></section>
 </main>
-<footer><div class="wrap"><span>© 2026 Shravana Sharma</span><span><a href="#">LinkedIn</a> · <a href="#">Résumé</a> · <a href="#">Dribbble</a></span></div></footer>
+<footer><div class="wrap"><span>© 2026 Shravana Sharma</span><span><a href="https://www.linkedin.com/in/shravana-sharma-9b4014224" target="_blank" rel="noopener">LinkedIn<span class="sr"> (opens in a new tab)</span></a></span></div></footer>
 
 <script>
 {
@@ -209,12 +214,15 @@ const S={
  pm1:`<div class="ph"><img src="img/screens/pm-vault.webp" alt="Unipass vault: 24 logins with search, filters, a warning that 2 passwords need attention, and the login list" width="1080" height="2400" loading="lazy"></div>`,
  pm2:`<div class="ph"><img src="img/screens/pm-generator.webp" alt="Unipass generator: a 16-character very strong password with copy and regenerate, length slider and character options" width="1080" height="2400" loading="lazy"></div>`
 };
+const ph=(d,n,alt)=>`<div class="ph"><img src="img/${d}/${n}.webp" alt="${alt}" width="780" height="1688" loading="lazy"></div>`;
 const apps=[
+ {id:'airlearn',name:'Airlearn',cat:'Language learning · Concept',bg:'#CDE9FB',a:ph('airlearn','recap','End of a Spanish lesson: 10 new words, 3 to look at again'),b:ph('airlearn','words','Your words: 12 to revise today in about 3 minutes'),c:ph('airlearn','speak','A speaking exercise with buttons to type instead or skip'),sum:'I sorted 240 public reviews of an app I used to work on. The most common problem was going back over old words, so I designed a way to do it.',cs:'airlearn.html'},
+ {id:'shelf',name:'Shelf',cat:'Web dashboard',bg:'#CFE3D8',a:'<div class="wb"><span aria-hidden="true"><u></u><u></u><u></u></span><img src="img/shelf/overview.webp" alt="Shelf dashboard: sales fell 8% this week, with a chart by day and a ranked list of reasons" width="2880" height="1920" loading="lazy"></div>',b:'',sum:'A sales dashboard that says what changed this week, why it happened and what to do about it.',cs:'shelf.html'},
  {id:'period',name:'Period tracker',cat:'Women\'s health',bg:'#F6D9DE',a:S.pt1,b:S.pt2,sum:'A cycle tracker that makes daily logging take seconds and explains predictions in plain language.',cs:'period-tracker.html',fig:'https://www.figma.com/design/42O59of5QPUHD4uwvIUMje/Period-Tracker'},
  {id:'meflight',cs:'meflight.html',name:'MeFlight',cat:'Travel',bg:'#0E2A4A',a:S.mf1,b:S.mf2,sum:'A flight companion that keeps gate, timing and journey details in one calm view, from check-in to baggage belt.',fig:'https://www.figma.com/design/fdYVWqdKHPl16jzXcihHlA/MeFlight'},
- {id:'vault',cs:'password-manager.html',name:'Password manager',cat:'Security',bg:'#DCE4FF',a:S.pm1,b:S.pm2,sum:'A password manager that makes good security feel simple: a clear vault, quick generation and honest warnings.',fig:'https://www.figma.com/design/EaqTbYvWj2HVJRFxZQHjh9/Unipass'}
+ {id:'vault',cs:'password-manager.html',name:'Unipass',cat:'Security',bg:'#DCE4FF',a:S.pm1,b:S.pm2,sum:'A password manager that makes good security feel simple: a clear vault, quick generation and honest warnings.',fig:'https://www.figma.com/design/EaqTbYvWj2HVJRFxZQHjh9/Unipass'}
 ];
-document.getElementById('projects').innerHTML=apps.map(x=>`<article class="proj" id="${x.id}"><div class="stage" style="background:${x.bg}">${x.a}${x.b}</div><div class="info"><h3>${x.name}</h3><span class="cat">( ${x.cat} )</span><p>${x.sum}</p><a class="go" href="${x.cs||'#'+x.id}">Read the case study <i aria-hidden="true">→</i></a>${x.fig?`<a class="fig" href="${x.fig}" target="_blank" rel="noopener">View the Figma file <span aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>`:''}</div></article>`).join('');
+document.getElementById('projects').innerHTML=apps.map(x=>`<article class="proj" id="${x.id}"><div class="stage" style="background:${x.bg}">${x.a}${x.b}${x.c||''}</div><div class="info"><h3>${x.name}</h3><span class="cat">( ${x.cat} )</span><p>${x.sum}</p><a class="go" href="${x.cs||'#'+x.id}">Read the case study <i aria-hidden="true">→</i></a>${x.fig?`<a class="fig" href="${x.fig}" target="_blank" rel="noopener">View the Figma file <span aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>`:''}</div></article>`).join('');
 const order=['crt','floppy','flip','player','camera','cd','mouse','pet','discman','cursor'];
 const G={};order.forEach(n=>{const im=new Image();im.src=`img/${n}.webp`;G[n]=`<img src="img/${n}.webp" alt="" draggable="false">`});
 const hz=document.getElementById('hz'),trail=document.getElementById('trail');
