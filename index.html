@@ -103,7 +103,7 @@ header.top .wrap{display:flex;align-items:center;gap:6px;min-height:68px}
 /* about */
 .about .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(32px,6vw,96px)}
 .about h2{font-size:clamp(28px,3.6vw,46px)}
-.about h2 mark{background:var(--sel);color:#17181B;padding:0 .12em;border-radius:6px}
+.about h2{isolation:isolate}.about h2 mark{position:relative;z-index:-1;background:var(--sel);color:#17181B;padding:0 .12em;border-radius:6px}
 .xp{list-style:none;margin:28px 0 0;padding:0;border-top:2px solid var(--ink)}
 .xp li{display:grid;grid-template-columns:124px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
 .xp span{font:500 14px var(--mono)}.xp b{display:block;font-weight:600}.xp small{color:var(--soft);font-size:15px}
@@ -174,7 +174,7 @@ footer a{color:var(--tapeink);text-decoration:none;padding:10px 0}
     <p>I studied electronics engineering and moved into design because I cared more about the person holding the device than the circuit inside it.</p>
     <p class="soft">At Unacademy's Airlearn I designed screens for learners and looked after the design system. Before that, I designed retail dashboards at NuvoRetail.</p>
     <ul class="xp">
-      <li><span>Feb–Aug 2026</span><div><b>Unacademy, Airlearn</b><small>Product operations and designer. Learner screens and the design system for a language app.</small></div></li>
+      <li><span>Feb–Aug 2026</span><div><b>Unacademy, Airlearn</b><small>Product operations and designer. Learner screens and the design system for a language app. <a href="https://airlearn.com" target="_blank" rel="noopener">airlearn.com<span class="sr"> (opens in a new tab)</span></a></small></div></li>
       <li><span>May–Aug 2025</span><div><b>NuvoRetail, Enlytical.ai</b><small>UI/UX design intern. Responsive dashboards for retail analytics.</small></div></li>
       <li><span>2022–26</span><div><b>B.Tech, Electronics and Telecommunication</b><small>Kalinga Institute of Industrial Technology</small></div></li>
     </ul>
